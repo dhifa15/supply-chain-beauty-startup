@@ -1,7 +1,7 @@
 [View Dashboard](https://bit.ly/4wa7Bzg)
 
 # 📦 Supply Chain Bottleneck & Performance Analytics
-![Main Dashboard]()
+![Main Dashboard](image.png)
 
 ## 📌 Project Overview
 This project aims to analyze supply chain operations and build an interactive analytics dashboard to uncover insights related to operational efficiency, supplier performance, inventory conditions, and business profitability within the cosmetics industry
